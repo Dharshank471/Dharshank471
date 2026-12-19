@@ -1,74 +1,71 @@
-# Hi, I'm K Dharshan
+# K Dharshan
 
-### Data Analytics | Business Intelligence | Predictive Analytics
+**Data Analyst · Business Intelligence · Applied Machine Learning**
 
-I'm a Computer Science and Engineering undergraduate with an interest in solving business problems through data analysis, visualization and predictive modeling.
+Computer Science undergraduate at Sri Venkateswara College of Engineering and Technology, Chittoor (2023–2027; CGPA 8.54). I use SQL, Python, Excel and Power BI to explore business data, build reports and evaluate analytical models.
 
-I work with SQL, Python, Power BI and Excel to transform raw data into meaningful business insights.
+[LinkedIn](https://www.linkedin.com/in/k-dharshan-2a175a2a6) · [Email](mailto:dharshank471@gmail.com) · [GitHub repositories](https://github.com/Dharshank471?tab=repositories)
 
-## Technical Skills
+## Selected work
 
-- **Programming:** Python, SQL
-- **Databases:** MySQL
-- **Business Intelligence:** Power BI, DAX, Power Query
-- **Data Analytics:** Excel, Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn
-- **Predictive Analytics:** Time-Series Forecasting, RFM Analysis, K-Means Clustering
-- **Development Tools:** JupyterLab, Git, GitHub
+### Supply Chain Inventory Optimization
+*Python · MySQL · Excel · Power BI · DAX*
 
-## Featured Projects
+- Analyzed 180,519 order items across 118 products and built 13 SQL reporting views and three Power BI pages with 95 DAX measures.
+- Used ABC–XYZ classification, safety stock and reorder points to flag 13 potential stockout risks. The model estimated a 45.65% annual holding-cost reduction.
+- Compared product-level rolling forecasts over 2,832 observations. The naive forecast recorded 29.40% WAPE versus 37.82% for a three-month moving average.
+- Recorded 149 data-quality checks across reporting and reconciliation workflows.
 
-### Supply Chain Inventory Optimization & Analytics
+[Repository](https://github.com/Dharshank471/Supply-Chain-Inventory-Optimization) · *Private repository*
 
-- Analyzed 180,519 transaction records across 118 products.
-- Developed three interactive Power BI dashboard pages and 95 DAX measures.
-- Identified a modeled 45.65% annual inventory holding cost reduction opportunity.
-- Implemented demand forecasting and product-level historical validation.
+### E-Commerce Customer Segmentation
+*Python · Pandas · RFM · K-Means · Power BI*
 
-**Technologies:** Excel, MySQL, Power BI, Python
+- Combined nine Olist datasets covering 99,441 orders and 93,357 customers.
+- Defined seven RFM segments and evaluated four standardized K-Means clusters (silhouette score: 0.3733).
+- Presented customer behavior patterns in Power BI to support retention and marketing analysis.
 
-*Private repository — project demonstration available upon request.*
+[Repository](https://github.com/Dharshank471/ECommerce-Customer-Segmentation-Engine)
 
-### E-Commerce Customer Segmentation Engine
+### CareerLens AI
+*Python · scikit-learn · FastAPI · React · TypeScript*
 
-- Analyzed 93,357 unique customers.
-- Developed seven RFM segments and four K-Means clusters.
-- Created customer analytics dashboards to support retention and marketing recommendations.
+- Built a placement-estimation and employability-assessment application. Its placement model uses three academic percentages from a 215-student MBA dataset.
+- Compared eight classifiers with stratified model selection; calibrated logistic regression had the lowest validation log loss (0.3784).
+- On a 43-record held-out set, it achieved 83.72% accuracy. The small, MBA-specific dataset limits how broadly the result should be interpreted.
 
-[View Project](https://github.com/Dharshank471/ECommerce-Customer-Segmentation-Engine)
+[Repository](https://github.com/Dharshank471/CareerLens-AI)
 
 ### Seasonal Agriculture Performance Analysis
+*Python · Pandas · NumPy · Matplotlib · Seaborn*
 
-- Analyzed 4,000 agricultural records.
-- Developed 18 visualizations covering seasonal yield, profitability and water efficiency.
+- Explored 4,000 records with 28 attributes and created 18 visualizations comparing seasonal yield, water efficiency and profitability.
 
-[View Project](https://github.com/Dharshank471/Seasonal-Agriculture-Performance-Analysis)
+[Repository](https://github.com/Dharshank471/Seasonal-Agriculture-Performance-Analysis)
 
 ### Coffee Sales Analysis
+*Microsoft Excel*
 
-- Developed an interactive Excel dashboard using Pivot Tables, Pivot Charts and XLOOKUP.
+- Built an interactive sales dashboard with PivotTables, PivotCharts, XLOOKUP, slicers and a timeline.
 
-[View Project](https://github.com/Dharshank471/coffee-sales-analysis-excel)
+[Repository](https://github.com/Dharshank471/coffee-sales-analysis-excel)
 
-## Certifications
+## Skills
 
-- Google Data Analytics Professional Certificate
-- IBM Data Analyst Professional Certificate
-- Oracle Cloud Infrastructure 2025 Certified Multicloud Architect Professional
-- Oracle Cloud Infrastructure 2025 Foundations Associate
+- **Programming and data:** Python, SQL, MySQL, Pandas, NumPy
+- **BI and reporting:** Power BI, DAX, Power Query, Excel, data modeling, KPI reporting
+- **Analytics:** Data cleaning, exploratory analysis, validation, forecasting, RFM analysis, K-Means
+- **Tools:** scikit-learn, Matplotlib, Seaborn, Statsmodels, JupyterLab, Git, GitHub
 
 ## Education
 
-B.Tech in Computer Science and Engineering  
-Sri Venkateswara College of Engineering and Technology  
-2023–2027 | CGPA: 8.54
+**B.Tech, Computer Science and Engineering** · Sri Venkateswara College of Engineering and Technology, Chittoor  
+2023–2027 (expected) · CGPA 8.54
 
-## Career Interests
+## Certifications
 
-Data Analytics, Business Intelligence, Business Analytics, Supply Chain Analytics and Predictive Analytics.
+Google Data Analytics Professional Certificate · IBM Data Analyst Professional Certificate · Oracle Cloud Infrastructure 2025 Certified Multicloud Architect Professional · Oracle Cloud Infrastructure 2025 Foundations Associate
 
-## Connect With Me
+---
 
-[LinkedIn](https://www.linkedin.com/in/k-dharshan-2a175a2a6)
-
-Open to internship and entry-level Data Analytics opportunities.
+I’m interested in entry-level data analytics and business intelligence roles, where I can work with business data, reporting and practical analysis.
